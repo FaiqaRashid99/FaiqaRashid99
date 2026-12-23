@@ -6,7 +6,7 @@
 <a href="mailto:faiqarashid99@gmail.com">✉️ faiqarashid99@gmail.com</a>
 </p>
 
-<p align="center">🎓 MS AI, CGPA 3.92 &nbsp;·&nbsp; 📄 Published at Frontier FIT 2025 (IEEE Xplore) &nbsp;·&nbsp; 🌫️ Live air quality forecasting</p>
+<p align="center">🎓 MS AI, CGPA 3.92 &nbsp;·&nbsp; 👩‍🏫 Senior Instructor, NUML &nbsp;·&nbsp; 📄 <a href="https://ieeexplore.ieee.org/document/11333630">Published at FIT 2025 (IEEE Xplore)</a> &nbsp;·&nbsp; 🌫️ Live air quality forecasting</p>
 
 ## 🚀 Featured projects
 
@@ -33,7 +33,7 @@ Also: a ROS 2 and Gazebo simulation of five drones in V formation with leader el
 
 ## 🧭 Journey
 
-<img src="assets/journey.svg" alt="Experience from 2022 to 2026" width="100%">
+<img src="assets/journey.svg" alt="Experience from 2022 to present" width="100%">
 
 ## 📚 Teaching visualizers
 
