@@ -1,49 +1,49 @@
-# Faiqa Rashid
+<a href="https://faiqarashid99.github.io/faiqa-portfolio/"><img src="assets/hero.svg" alt="Faiqa Rashid, AI and machine learning, Islamabad" width="100%"></a>
 
-**AI and machine learning professional · MS in Artificial Intelligence · Islamabad**
+<p align="center">
+<a href="https://faiqarashid99.github.io/faiqa-portfolio/"><b>🛸 Explore my 3D portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/faiqa-rashid-a10b381a5">💼 LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:faiqarashid99@gmail.com">✉️ faiqarashid99@gmail.com</a>
+</p>
 
-I work across data analysis, machine learning and web development.
+<p align="center">🎓 MS AI, CGPA 3.92 &nbsp;·&nbsp; 📄 Published at Frontier FIT 2025 (IEEE Xplore) &nbsp;·&nbsp; 🌫️ Live air quality forecasting</p>
 
-**[Explore my 3D portfolio](https://faiqarashid99.github.io/faiqa-portfolio/)** · [LinkedIn](https://www.linkedin.com/in/faiqa-rashid-a10b381a5) · faiqarashid99@gmail.com
+## 🚀 Featured projects
 
-## Highlights
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/FaiqaRashid99/autonomous-coding-agent"><img src="assets/agent.svg" alt="Multi-agent coding agent (in development)" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/FaiqaRashid99/pearls-aqi-predictor"><img src="assets/aqi.svg" alt="Islamabad AQI forecaster" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/FaiqaRashid99/An-LLM-based-Neuro-symbolic-Approach-for-Designing-Fuzzy-Logic-Controllers"><img src="assets/fuzzy.svg" alt="LLM-based fuzzy logic controllers" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/FaiqaRashid99/SleepDisorderClassification"><img src="assets/sleep.svg" alt="Sleep disorder classification" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/FaiqaRashid99/FaceAttendanceSystem"><img src="assets/face.svg" alt="Face attendance system" width="100%"></a></td>
+<td width="50%"><a href="https://faiqarashid99.github.io/faiqa-portfolio/"><img src="assets/world.svg" alt="3D portfolio" width="100%"></a></td>
+</tr>
+</table>
 
-- MS in Artificial Intelligence, COMSATS University Islamabad (CGPA 3.92)
-- Published at Frontier FIT 2025, listed in IEEE Xplore
-- Built an end-to-end MLOps pipeline that forecasts Islamabad's air quality 72 hours ahead
+Also: a ROS 2 and Gazebo simulation of five drones in V formation with leader election · [live AQI dashboard](https://pearls-aqi-predictor-gf5vcjmhgdibssgxha7erk.streamlit.app/)
 
-## Featured projects
+## 🧠 Skills
 
-| Project | What it is |
-|---|---|
-| [Multi-agent coding agent](https://github.com/FaiqaRashid99/autonomous-coding-agent) *(in development)* | LangGraph agents that plan, write, test, review and debug code |
-| [Islamabad AQI forecaster](https://github.com/FaiqaRashid99/pearls-aqi-predictor) · [live dashboard](https://pearls-aqi-predictor-gf5vcjmhgdibssgxha7erk.streamlit.app/) | Automated retraining, SHAP explainability, CI/CD |
-| [LLM-based fuzzy logic controllers](https://github.com/FaiqaRashid99/An-LLM-based-Neuro-symbolic-Approach-for-Designing-Fuzzy-Logic-Controllers) | MS thesis: neuro-symbolic controller design from natural language |
-| [Sleep disorder classification](https://github.com/FaiqaRashid99/SleepDisorderClassification) | Machine learning with CTGAN data augmentation |
-| [Face attendance system](https://github.com/FaiqaRashid99/FaceAttendanceSystem) | Final year project using image processing |
-| Drone swarm simulation | Five drones in V formation with leader election (ROS 2, Gazebo) |
+<img src="assets/skills.svg" alt="Skills in Python, machine learning, LLMs and agents, data and web" width="100%">
 
-## Teaching visualizers
+## 🧭 Journey
+
+<img src="assets/journey.svg" alt="Experience from 2022 to 2026" width="100%">
+
+## 📚 Teaching visualizers
 
 [Sorting arrays](https://github.com/FaiqaRashid99/Sorting_Arrays) · [Linked list](https://github.com/FaiqaRashid99/LinkedList_visuualization) · [Doubly linked list](https://github.com/FaiqaRashid99/doublyLinkedList_visualizer) · [Graphs](https://github.com/FaiqaRashid99/graphs-visualizer)
 
-## Experience
+<details>
+<summary><b>🎓 Education and certificates</b></summary>
 
-- **Teaching Associate**, COMSATS University Islamabad (Sep 2025 – Jun 2026)
-- **IT Analyst**, PEMRA (Jul – Aug 2024)
-- **Exploratory Data Analyst**, AICP (Jan – Mar 2024)
-- **PHP Web Developer**, Solution Players (Mar – Jun 2023)
-- **SQA Intern**, Pakistan Telecommunication Authority (Aug – Sep 2022)
-
-## Skills
-
-**Languages:** Python, SQL, PHP, JavaScript
-**Machine learning:** TensorFlow, Keras, XGBoost, SHAP
-**LLMs and agents:** LangGraph, Ollama, DeepSeek, LLaMA, StarCoder, WizardCoder, Gemini
-**Data and web:** Power BI, Excel, AWS Analytics, Supabase, FastAPI, MySQL
-
-## Education and certificates
-
-- MS Artificial Intelligence, COMSATS University Islamabad (2023 – 2025)
+- MS Artificial Intelligence, COMSATS University Islamabad (2023 – 2025, CGPA 3.92)
 - BS Computer Science, International Islamic University Islamabad (2018 – 2022, CGPA 3.52)
-- AWS Academy Graduate (Data Analytics), Data Analyst (Leverify), Scrum, Web Designing (Bahria University)
+- AWS Academy Graduate (Data Analytics), Data Analyst (Leverify), Scrum and freelancing, Web Designing (Bahria University), Microsoft Office Specialist: Word 2013
+
+</details>
